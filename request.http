@@ -1,0 +1,46 @@
+
+### GET content Users
+GET http://localhost:3006/travel-brain/users HTTP/1.1
+### GET content Users by ID
+GET http://localhost:3006/travel-brain/users/6933037ab306d97b3285b150 HTTP/1.1
+### POST content Users
+POST http://localhost:3006/travel-brain/users HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "Gpcaceres2",
+    "email": "gpcaceres2@espe.edu.ec",
+    "password": "securePassword123",
+    "name": "German Caceres",
+    "role": "ADMIN",
+    "status": "ACTIVE"
+}
+###
+PUT http://localhost:3006/travel-brain/users/6933037ab306d97b3285b150 HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "GpVillagomez",
+    "email": "gpvillagomez@espe.edu.ec",
+    "password": "securePassword123",
+    "name": "German Caceres",
+    "role": "ADMIN",
+    "status": "ACTIVE"
+}
+
+### GET Content Trips
+GET http://localhost:3006/travel-brain/trips HTTP/1.1
+
+### POST Content Trips
+POST http://localhost:3006/travel-brain/trips HTTP/1.1
+Content-Type: application/json
+
+{
+    "userId": 1,
+    "tittle": "Exploring the Mountains",
+    "destination": "Rocky Mountains",
+    "startDate": "2024-07-01",
+    "endDate": "2024-07-10",
+    "budget": 1500,
+    "description": "A thrilling adventure through the Rocky Mountains."    
+}

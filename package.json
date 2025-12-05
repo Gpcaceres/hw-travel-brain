@@ -1,0 +1,17 @@
+{
+  "name": "hw15-travelbrain",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Germán Cáceres",
+  "license": "ISC",
+  "description": "Homework 19 - TravelBrain",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0",
+    "nodemon": "^3.1.11"
+  }
+}

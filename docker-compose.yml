@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  travel-brain-app:
+    build: .
+    ports:
+      - "3006:3006"
+    environment:
+      - NODE_ENV=development
+    restart: always
